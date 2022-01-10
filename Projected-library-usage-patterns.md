@@ -27,7 +27,7 @@ I want
 - A Python environment, with `libpython3.Xm.so` (where X is Python version) on the library search path, for loading Python manager plugins (provided by on-site package maintainer)
 - A Python bootstrap function to call in a `pyopenassetio.hpp`, since the app itself doesn't do this.
 
-## C: Intergation into a non-QT desktop application
+## C: Integration into a non-`Qt` desktop application
 
 - A python or C++ desktop application that uses some other UI framework.
 
