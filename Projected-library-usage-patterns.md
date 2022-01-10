@@ -27,25 +27,7 @@ I want
 - A Python environment, with `libpython3.Xm.so` (where X is Python version) on the library search path, for loading Python manager plugins (provided by on-site package maintainer)
 - A Python bootstrap function to call in a `pyopenassetio.hpp`, since the app itself doesn't do this.
 
-## C: Standalone `Python` pipeline script
-
-As a
-- Light-weight pipeline script/tool written in pure `Python`.
-
-I want
-- A pip package that installs `openassetio` (`.py`/`.so`/`.pyd`) for my particular version of Python
-- `openassetio` library statically links all dependencies
-- No symbol pollution from internals/statically linked libraries
-
-## D: Invocation by another library/framework
-
-- Other frameworks may wish to support the resolution of indirect internal references (eg: Asset Resolver in USD, OpenTimelineIO).
-
-## E: Invocation from other languages (eg: JavaScript)
-
-- Extension of tools not traditionally designed around the M&E toolchain, eg: Photoshop's [UXP API](https://www.adobe.io/photoshop/uxp/2022/uxp/reference-js/).
-
-## F: Package maintainer
+## C: Package maintainer
 
 As a 
 - conan/vcpkg/conda/etc package maintainer for a company's internal package registry
@@ -56,6 +38,24 @@ I want
 - Dependency versions stick to VFX reference platform versions where available
 - Documented all dependency versions.
 - Documented dependency CMake targets and what they're expected to provide.
+
+## D: Standalone `Python` pipeline script
+
+As a
+- Light-weight pipeline script/tool written in pure `Python`.
+
+I want
+- A pip package that installs `openassetio` (`.py`/`.so`/`.pyd`) for my particular version of Python
+- `openassetio` library statically links all dependencies
+- No symbol pollution from internals/statically linked libraries
+
+## E: Invocation by another library/framework
+
+- Other frameworks may wish to support the resolution of indirect internal references (eg: Asset Resolver in USD, OpenTimelineIO).
+
+## F: Invocation from other languages (eg: JavaScript)
+
+- Extension of tools not traditionally designed around the M&E toolchain, eg: Photoshop's [UXP API](https://www.adobe.io/photoshop/uxp/2022/uxp/reference-js/).
 
 ## G: Project CI
 
