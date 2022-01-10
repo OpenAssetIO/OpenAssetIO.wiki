@@ -27,7 +27,11 @@ I want
 - A Python environment, with `libpython3.Xm.so` (where X is Python version) on the library search path, for loading Python manager plugins (provided by on-site package maintainer)
 - A Python bootstrap function to call in a `pyopenassetio.hpp`, since the app itself doesn't do this.
 
-## C: Package maintainer
+## C: Intergation into a non-QT desktop application
+
+- A python or C++ desktop application that uses some other UI framework.
+
+## D: Package maintainer
 
 As a 
 - conan/vcpkg/conda/etc package maintainer for a company's internal package registry
@@ -39,7 +43,7 @@ I want
 - Documented all dependency versions.
 - Documented dependency CMake targets and what they're expected to provide.
 
-## D: Standalone `Python` pipeline script
+## E: Standalone `Python` pipeline script
 
 As a
 - Light-weight pipeline script/tool written in pure `Python`.
@@ -49,15 +53,15 @@ I want
 - `openassetio` library statically links all dependencies
 - No symbol pollution from internals/statically linked libraries
 
-## E: Invocation by another library/framework
+## F: Invocation by another library/framework
 
 - Other frameworks may wish to support the resolution of indirect internal references (eg: Asset Resolver in USD, OpenTimelineIO).
 
-## F: Invocation from other languages (eg: JavaScript)
+## G: Invocation from other languages (eg: JavaScript)
 
 - Extension of tools not traditionally designed around the M&E toolchain, eg: Photoshop's [UXP API](https://www.adobe.io/photoshop/uxp/2022/uxp/reference-js/).
 
-## G: Project CI
+## H: Project CI
 
 As a 
 - GitHub Action
@@ -69,7 +73,7 @@ I want
 
 ## Speculative
 
-### H: Managers with SDKs in languages other than `C++`/`Python`
+### 1: Managers with SDKs in languages other than `C++`/`Python`
 
 - Managers may already be abstracted over some service-based interface, but already have SDKs in other languages.
 - Being able to bridge to these would avoid the need to recreate these in `C++` or `Python`.
