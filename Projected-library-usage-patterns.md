@@ -2,7 +2,7 @@ OAIO Projected library usage patterns
 
 This page covers details of the various scenarios in which we foresee OpenAssetIO being used within other projects.
 
-## A: Integration into `C++`/`Python `Qt` desktop application
+## A: Integration into `C++`/`Python` `Qt` desktop application
 
 As a
 - Existing Qt application based around a `QApplication`.
