@@ -1,6 +1,6 @@
 # January 10th 2022
 
-**Attendees: **
+**Attendees**
 
 [Zoom Link](https://thefoundry.zoom.us/j/97582912679)
 
