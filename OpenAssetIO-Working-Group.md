@@ -2,6 +2,8 @@
 
 [Meeting Recording](https://drive.google.com/file/d/1rIGuFN1VJd_t0UPIoDU0_pPDka7SCx8X/view?usp=sharing)
 
+[Meeting Slides](https://github.com/TheFoundryVisionmongers/OpenAssetIO/wiki/Slides-for-Working-Group-001-2022-01-13)
+
 Date/Time: 13th January 2022 @ 17:00 GMT
 
 **Discussion Points and Recording Timings**
