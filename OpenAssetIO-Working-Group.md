@@ -15,7 +15,9 @@ Add to Calendar: [Calendar Invite](https://calendar.google.com/event?action=TEMP
 
 ***
 
-# February 11th 2022 @ 17:00 GMT
+# February 11th 2022
+
+Date/Time: 11th February 2022 @ 17:00 GMT
 
 Agenda:
 
