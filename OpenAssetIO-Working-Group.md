@@ -8,7 +8,7 @@ The working group is open to anyone who wishes to join, all meetings will be rec
 
 ## Meeting details
 
-Zoom link: https://thefoundry.zoom.us/j/97582912679
+Zoom link: https://thefoundry.zoom.us/j/97582912679 <br>
 Frequency: Every 4 weeks on Thursday
 
 ***
