@@ -21,6 +21,8 @@ Date/Time: 11th February 2022 @ 17:00 GMT
 
 Agenda:
 
+- Update on `C++` and `Python` work.
+
 ***
 
 
