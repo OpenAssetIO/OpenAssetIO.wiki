@@ -21,7 +21,9 @@ Date/Time: 11th February 2022 @ 17:00 GMT
 
 Agenda:
 
-- Update on `C++` and `Python` work.
+- Update on `C++` and `Python` work
+- Question: How do people install libraries and manage versions?
+- Question: How important is "ABI isolation" for `C++` plugins?
 
 ***
 
