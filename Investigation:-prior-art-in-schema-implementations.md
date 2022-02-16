@@ -10,6 +10,13 @@ The implementation of `Specification` types must be extensible by hosts/managers
 
 ## OpenTimelineIO
 
+
+### Summary
+
+Of particular interest for OpenAssetIO specifications is the OTIO `TypeRegistry` and how both C++ and Python plugins are able to implement unambiguous properties (member variables in C++ and `@property`s in Python), but fall back to an `UnknownSchema` default dict-like interface for unrecognized data.
+
+### Details
+
 The [.otio format](https://opentimelineio.readthedocs.io/en/latest/tutorials/otio-file-format-specification.html#example) is a JSON-based format. 
 
 The key addition is magic `OTIO_SCHEMA` string  properties that detail a schema identifier and version (dot-delimited). During parsing, a registry is queried to map the schema identifier/version to a class. If no class is found then an `UnknownSchema` is used. 
