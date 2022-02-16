@@ -28,4 +28,4 @@ Python plugins are registered using an `@core.register_type` class decorator tha
 
 The `TypeRegistry` also holds optional upgrade functions, to be used to pre-process the dictionary read from a `.otio` for a given `OTIO_SCHEMA`  to make it compatible with the latest version.
 
-During serialisation, a unique string ID is generated for each object, which is kept in a map for use in preventing infinite recursion due to circular references. By default this means throwing an exception. With the compiler flag `OTIO_INSTANCING_SUPPORT`, the ID is instead serialised as a `OTIO_REF_ID ` property, and circular references are supported by replacing already-serialised objects with the ID. 
+During serialisation, a unique string ID is generated for each object, which is kept in a map for use in preventing infinite recursion due to circular references. By default this means throwing an exception. With the compiler definition `OTIO_INSTANCING_SUPPORT`, the ID is instead serialised as a `OTIO_REF_ID ` property, and circular references are supported by replacing already-serialised objects with the ID. 
