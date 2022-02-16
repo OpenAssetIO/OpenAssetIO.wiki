@@ -14,7 +14,7 @@ The [.otio format](https://opentimelineio.readthedocs.io/en/latest/tutorials/oti
 
 The key addition is magic `OTIO_SCHEMA` string  properties that detail a schema identifier and version (dot-delimited). During parsing, a registry is queried to map the schema identifier/version to a class. If no class is found then an `UnknownSchema` is used. 
 
-The properties following on from the `OTIO_SCHEMA` property give the data required to instantiate an instance of that schema. The values of these properties can be a JSON dictionary, where the first property of that child dictionary is a (different) `OTIO_SCHEMA`. Hence hierarchical objects can be represented.
+The JSON properties following on from the `OTIO_SCHEMA` property give the data required to instantiate an instance of that schema. The values of these properties can be a JSON dictionary, where the first property of that child dictionary is a (different) `OTIO_SCHEMA`. Hence hierarchical objects can be represented.
 
 In terms of implementation, the core is in C++, with Python bindings that mirror the C++ plus some extensions. All objects that can be serialized to/from `.otio` files inherit from a `SerializableObject`. (De)serialization makes heavy use of an `any` data structure for keys/values and an `AnyDictionary` container.
 
