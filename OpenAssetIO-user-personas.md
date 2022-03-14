@@ -8,6 +8,8 @@ As a project, the majority of OpenAssetIO users are software developers. We coun
 
 These developers predominantly work as part of a larger team, maintaining desktop applications that typically run on bare metal close to the user. Most of these developers work for an ISV (Independent Software Vendor) who license their products through a perpetual licence + annual maintenance or subscription model. Releases of their tools are usually a mix of iterative refinement and headline feature development to drive the sales cycle, as such release windows are subject to influence by many commercial and technical factors.
 
+These products are extensively customised in the field when deployed and are required to provide robust, stable API surface areas to facilitate extension and automation.
+
 - **Languages:** C, C++, Python, Lua
 - **Platforms:** Linux, Windows, macOS
 - **Frameworks:** STL, Qt, ImGui, proprietory, boost, pybind, pyside
