@@ -8,6 +8,7 @@ These developers predominantly work as part of a larger team, maintaining deskto
 
 - Languages: C, C++, Python, Lua
 - Platforms: Linux, Windows, macOS
+- Frameowrks: STL, Qt, ImGui, proprietory, boost, pybind, pyside
 - Codebase age: Can be 20y+
 - Ability to adopt new language standards: Mixed, target platform limitations (eg: https://vfxplatform.com), codebase/toolchain age.
 
