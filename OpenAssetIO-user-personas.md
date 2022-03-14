@@ -33,7 +33,9 @@ These developers work as part of an in-house team delivering the production crit
 
 Historically, the pipeline supported by these systems has been the "secret source" forming the competitive advantage for any particular business, by allowing forecasting and delivery to be as efficient as possible. As such, the systems developed are often tightly coupled to a particular companies business processes, and require deep integration into artist tooling.
 
-- **Languages:** JavaScript, C++, Python, CSS, HTML, *SQL, GraphQL 
+These systems are often a mix of centralised and decentralised databases, distributed processing management, web services, in-application plugins and extension and miscellaneous glue code in a variety of languages.
+
+- **Languages:** JavaScript, C++, Python, Lua, CSS, HTML, *SQL, GraphQL 
 - **Platforms:** Linux, Windows, macOS
 - **Frameworks:** STL, Qt, Node.js, React, Svelt, pyside, modern web and db stuff.
 - **Codebase age:** Can be 10y+
@@ -47,4 +49,4 @@ Similar to the in-house management system authors but with a commercial focus. T
 - As they have to satisfy a larger audience, the matrix of target applications and deployment platforms/scenarios may well be somewhat larger.
 - In recently years, many commercial managers have switched to a Software-as-a-Service (SaaS) model. Amongst other factors, the task of updating customer deployments within [TPN](https://www.ttpn.org) hardened networks is a huge support challenge.
 - Vendors supporting the SaaS model may well be taking advantage of modern Platform-as-a-Service (PasS) and SaaS solutions for database/storage etc such as those provided by Amazon, Google, Azure et. al.
-
+- These tools may be somewhat less encompassing and still require a significant amount of proprietary development by their customers to fully integrate into their workflows. 
