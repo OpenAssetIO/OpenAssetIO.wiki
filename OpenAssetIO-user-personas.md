@@ -38,7 +38,7 @@ These systems are often a mix of centralised and decentralised databases, distri
 - **Languages:** JavaScript, C++, Python, Lua, CSS, HTML, *SQL, GraphQL 
 - **Platforms:** Linux, Windows, macOS
 - **Frameworks:** STL, Qt, Node.js, React, Svelt, pyside, modern web and db stuff.
-- **Codebase age:** Can be 10y+
+- **Codebase age:** Can be 20y+
 - **Ability to adopt new language standards:** Mixed, there is often a service architecture de-coupling the in-application code from the storage back-end. In-application code however is often tied to the target tool versions. The sheer volume of code written, often by a small team, can also make updating to new technologies somewhat challenging (see the retirement of Python 2.6 in the sector). They also generally operate with a [TPN](https://www.ttpn.org) hardened environment, which places stringent restrictions on off-network activities.
 
 
@@ -50,3 +50,4 @@ Similar to the in-house management system authors but with a commercial focus. T
 - In recently years, many commercial managers have switched to a Software-as-a-Service (SaaS) model. Amongst other factors, the task of updating customer deployments within [TPN](https://www.ttpn.org) hardened networks is a huge support challenge.
 - Vendors supporting the SaaS model may well be taking advantage of modern Platform-as-a-Service (PasS) and SaaS solutions for database/storage etc such as those provided by Amazon, Google, Azure et. al.
 - For reasons of consensus, these tools may be somewhat less encompassing and still require a significant amount of proprietary development by their customers to fully integrate into their workflows. For this they are required to provide stable, and robust APIs as well as end-user functionality.
+- Codebases _may_ be much newer.
