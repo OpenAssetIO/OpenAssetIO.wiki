@@ -33,7 +33,7 @@ These developers work as part of an in-house team delivering the production crit
 
 Historically, the pipeline supported by these systems has been the "secret source" forming the competitive advantage for any particular business, by allowing forecasting and delivery to be as efficient as possible. As such, the systems developed are often tightly coupled to a particular companies business processes, and require deep integration into artist tooling.
 
-These systems are often a mix of centralised and decentralised databases, distributed processing management, web services, in-application plugins and extension and miscellaneous glue code in a variety of languages.
+These systems are often a mix of centralised and decentralised databases, distributed processing management, web services, in-application plugins and extensions and miscellaneous glue code in a variety of languages.
 
 - **Languages:** JavaScript, C++, Python, Lua, CSS, HTML, *SQL, GraphQL 
 - **Platforms:** Linux, Windows, macOS
