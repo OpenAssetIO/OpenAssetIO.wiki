@@ -8,7 +8,7 @@ As a project, the majority of OpenAssetIO users are software developers. We coun
 
 These developers predominantly work as part of a larger team, maintaining desktop applications that typically run on bare metal close to the user. Most of these developers work for an ISV (Independent Software Vendor) who license their products through a perpetual licence + annual maintenance or subscription model. Releases of their tools are usually a mix of iterative refinement and headline feature development to drive the sales cycle, as such, release windows are subject to influence by many commercial and technical factors.
 
-These products are extensively customised in the field when deployed and are required to provide robust, stable API surface areas to facilitate extension and automation.
+These products are extensively customised in the field when deployed and are required to provide robust, stable API surface areas to facilitate extension and automation. They usually exist as "islands", and their customers connect them together to form a pipeline, through proprietary code using these APIs. There are also some commercial or open source pipeline projects.
 
 - **OpenAssetIO API alignement:** Host
 - **Languages:** C, C++, Python, Lua
@@ -16,6 +16,13 @@ These products are extensively customised in the field when deployed and are req
 - **Frameworks:** STL, Qt, ImGui, proprietory, boost, pybind, pyside
 - **Codebase age:** Can be 20y+
 - **Ability to adopt new language standards:** Mixed, target platform limitations (eg: https://vfxplatform.com), codebase/toolchain age. Control over public API surface may make internal adoption easier.
+
+Interested in:
+ - Stable, robust, documented APIs.
+ - Ways to abstract specific customer requirements.
+ - Multi-platform compatibility.
+ - Wide-spread adoption.
+ - Delegating risk.
 
 ## Proprietary DCC tool author
 
@@ -25,6 +32,10 @@ Similar to the commercial DCC tool author with some notable exceptions, generall
 - Target platforms and technologies can be more focused to a well-known set of users and scenarios vs having to generalise to a public user base
 - The approach to software development _may_ be more pragmatic than in a commercial engineering setting as allowed by a highly managed deployment environment.
 
+Interested in:
+ - Stable, robust, documented APIs.
+ - Flexibility and ability to customise to specific needs.
+ - Speeding up workflows or reducing cost of delivery.
 
 ## Proprietary DAM/AMS/PT system author
 
@@ -43,6 +54,12 @@ These systems are often a mix of centralised and decentralised databases, distri
 - **Codebase age:** Can be 20y+
 - **Ability to adopt new language standards:** Mixed, there is often a service architecture de-coupling the in-application code from the storage back-end. In-application code however is often tied to the target tool versions. The sheer volume of code written, often by a small team, can also make updating to new technologies somewhat challenging (see the retirement of Python 2.6 in the sector). They also generally operate with a [TPN](https://www.ttpn.org) hardened environment, which places stringent restrictions on off-network activities.
 
+Intersted in:
+ - Stable, robust, documented APIs.
+ - Flexibility and ability to customise to specific needs.
+ - Speeding up workflows or reducing cost of delivery.
+ - Facilitating interoperability between tools.
+ - Distributed and scalable systems.
 
 ## Commercial DAM/AMS/PT system author
 
@@ -54,6 +71,13 @@ Similar to the in-house management system authors but with a commercial focus. T
 - For reasons of consensus, these tools may be somewhat less encompassing and still require a significant amount of proprietary development by their customers to fully integrate into their workflows. For this they are required to provide stable, and robust APIs as well as end-user functionality.
 - Codebases _may_ be much newer, than the proprietary ones.
 
+Intersted in:
+ - Stable, robust, documented APIs.
+ - Ways to abstract specific customer requirements.
+ - Reducing the integration cost for customers.
+ - Reducing the number of permutations in the integration matrix.
+ - Facilitating interoperability between tools.
+ - Distributed and scalable systems.
 
 ## Pipeline Technical Director (TD)
 
@@ -71,3 +95,10 @@ When working under the broader remit, and on more immediate solutions, their wor
 - **Frameworks:** Qt, pyside, database technologies
 - **Codebase age:** From short-lived to long term depending on specific tasks.
 - **Ability to adopt new language standards:** Mixed, often constrained by technology choices that exist within the pipeline itself, however new solutions may be free to innovate as required to solve a specific need.
+
+Intersted in:
+ - Simple, easy to us, stable, robust, documented APIs.
+ - Ways to solve a problem quickly.
+ - Interoperability between tools.
+ - Automation.
+ - Availability of tools via common scripting languages.
