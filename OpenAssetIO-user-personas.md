@@ -70,4 +70,4 @@ When working under the broader remit, and on more immediate solutions, their wor
 - **Platforms:** Linux, Windows, macOS
 - **Frameworks:** Qt, pyside, database technologies
 - **Codebase age:** From short-lived to long term depending on specific tasks.
-- **Ability to adopt new language standards:** Mixed, often are constrained by technology choices that exist within the pipeline itself, however new solution may be free to innovate however is required to solve a specific need.
+- **Ability to adopt new language standards:** Mixed, often constrained by technology choices that exist within the pipeline itself, however new solutions may be free to innovate as required to solve a specific need.
