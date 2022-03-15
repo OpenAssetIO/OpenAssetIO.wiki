@@ -6,7 +6,7 @@ As a project, the majority of OpenAssetIO users are software developers. We coun
 
 > DCC: Digital Content Creation, usually used to refer to tools such as Houdini, Nuke, Katana, Mari, Maya, Photoshop, ZBrush, et. al. that are used within the Media Creation sector to produce digital equivalents of the traditional mediums for making 2D/3D artwork/models. Known as a "host" in OpenAssetIO speak.
 
-These developers predominantly work as part of a larger team, maintaining desktop applications that typically run on bare metal close to the user. Most of these developers work for an ISV (Independent Software Vendor) who license their products through a perpetual licence + annual maintenance or subscription model. Releases of their tools are usually a mix of iterative refinement and headline feature development to drive the sales cycle, as such release windows are subject to influence by many commercial and technical factors.
+These developers predominantly work as part of a larger team, maintaining desktop applications that typically run on bare metal close to the user. Most of these developers work for an ISV (Independent Software Vendor) who license their products through a perpetual licence + annual maintenance or subscription model. Releases of their tools are usually a mix of iterative refinement and headline feature development to drive the sales cycle, as such, release windows are subject to influence by many commercial and technical factors.
 
 These products are extensively customised in the field when deployed and are required to provide robust, stable API surface areas to facilitate extension and automation.
 
@@ -32,7 +32,7 @@ Similar to the commercial DCC tool author with some notable exceptions, generall
 
 These developers work as part of an in-house team delivering the production critical systems used within Media Creation environments such as visual effects houses and animation studios. Similarly to the proprietary tool developer, the main drive is to deliver specific internal deadlines and workflow requirements.
 
-Historically, the pipeline supported by these systems has been the "secret source" forming the competitive advantage for any particular business, by allowing forecasting and delivery to be as efficient as possible. As such, the systems developed are often tightly coupled to a particular companies business processes, and require deep integration into artist tooling.
+Historically, the pipeline supported by these systems has been the "secret sauce" forming the competitive advantage for any particular business, by allowing forecasting and delivery to be as efficient as possible. As such, the systems developed are often tightly coupled to a particular companies business processes, and require deep integration into artist tooling.
 
 These systems are often a mix of centralised and decentralised databases, distributed processing management, web services, in-application plugins and extensions and miscellaneous glue code in a variety of languages.
 
@@ -49,7 +49,7 @@ These systems are often a mix of centralised and decentralised databases, distri
 Similar to the in-house management system authors but with a commercial focus. Their products are often designed to form off-the-shelf solutions for customers who don't want (or don't have the inclination for) the risk/resourcing overhead of developing their own. Notable differences:
 
 - As they have to satisfy a larger audience, the matrix of target applications and deployment platforms/scenarios may well be somewhat larger.
-- In recently years, many commercial managers have switched to a Software-as-a-Service (SaaS) model. Amongst other factors, the task of updating customer deployments within [TPN](https://www.ttpn.org) hardened networks is a huge support challenge.
+- In recent years, many commercial managers have switched to a Software-as-a-Service (SaaS) model. Amongst other factors, the task of updating customer deployments within [TPN](https://www.ttpn.org) hardened networks is a huge support challenge.
 - Vendors supporting the SaaS model may well be taking advantage of modern Platform-as-a-Service (PasS) and SaaS solutions for database/storage etc such as those provided by Amazon, Google, Azure et. al.
 - For reasons of consensus, these tools may be somewhat less encompassing and still require a significant amount of proprietary development by their customers to fully integrate into their workflows. For this they are required to provide stable, and robust APIs as well as end-user functionality.
 - Codebases _may_ be much newer.
