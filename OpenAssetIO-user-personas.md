@@ -52,7 +52,7 @@ Similar to the in-house management system authors but with a commercial focus. T
 - In recent years, many commercial managers have switched to a Software-as-a-Service (SaaS) model. Amongst other factors, the task of updating customer deployments within [TPN](https://www.ttpn.org) hardened networks is a huge support challenge.
 - Vendors supporting the SaaS model may well be taking advantage of modern Platform-as-a-Service (PasS) and SaaS solutions for database/storage etc such as those provided by Amazon, Google, Azure et. al.
 - For reasons of consensus, these tools may be somewhat less encompassing and still require a significant amount of proprietary development by their customers to fully integrate into their workflows. For this they are required to provide stable, and robust APIs as well as end-user functionality.
-- Codebases _may_ be much newer.
+- Codebases _may_ be much newer, than the proprietary ones.
 
 
 ## Pipeline Technical Director (TD)
