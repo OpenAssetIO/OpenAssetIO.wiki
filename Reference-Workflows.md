@@ -1,4 +1,4 @@
-## Context access usages
+## Context access usages (FnAssetAPI)
 
 ### kRead
 - [API] "I am resolving a reference and intend to consume the resulting data".
