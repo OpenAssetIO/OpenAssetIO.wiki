@@ -1,4 +1,4 @@
-OAIO Projected library usage patterns
+OpenAssetIO Projected library usage patterns
 
 This page covers details of the various scenarios in which we foresee OpenAssetIO being used within other projects.
 
